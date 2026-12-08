@@ -1,5 +1,5 @@
 ## Hi there 👋
-![⭐️](https://github.com/AVinaFB/AVinaFB/AVinaFB/main/tree.gif)
+![⭐️](https://github.com/AVinaFB/AVinaFB/blob/main/tree.gif)
 <!--
 **AVinaFB/AVinaFB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
